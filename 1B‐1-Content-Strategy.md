@@ -54,8 +54,8 @@
 ## Content outline
 Universal content
 ### 1. Header Content:
-•	Logo
-•	Menu
+* Logo
+* Menu
 > Home
 > About Us
 > Products
