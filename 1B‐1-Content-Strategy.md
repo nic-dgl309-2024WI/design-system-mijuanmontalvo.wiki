@@ -52,10 +52,10 @@
 
 ***
 ## Content outline
-Universal content
+## Universal content
 ### 1. Header Content:
 * Logo
-* Menu ( Home - About Us - Products - Services - Community - Contact
+* Menu ( Home - About Us - Products - Services - Community - Contact)
 ### 2. Footer Content:
 •	Explore
 o	Home
