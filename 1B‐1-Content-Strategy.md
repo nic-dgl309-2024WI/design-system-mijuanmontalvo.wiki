@@ -51,9 +51,9 @@
 * Green your life
 
 ***
-Content outline
+## Content outline
 Universal content
-1. Header Content:
+### 1. Header Content:
 •	Logo
 •	Menu
 o	Home
@@ -62,7 +62,7 @@ o	Products
 o	Services
 o	Community
 o	Contact
-2. Footer Content:
+### 2. Footer Content:
 •	Explore
 o	Home
 o	About Us
@@ -71,29 +71,29 @@ o	Services
 o	Community
 o	Contact
 •	Social media (facebook, Instagram, etc.)
-Home page
+### Home page
 1.	Banner with pictures
 2.	Description of Outback Nursery
 3.	General information and pictures
-About Us
+### About Us
 1.	Our Story
 2.	Our Team
 3.	Our Mission
-Products
+### Products
 1.	Trees
 2.	Bushes
 3.	Gardening articles
-Services
+### Services
 1.	Gift Certificates
 2.	Gardening Tips
 3.	Plant Care Guides
 4.	Seasonal Tips
-Community
+### Community
 1.	Partners
 2.	Testimonials
 3.	Events
 4.	Blog and news
-Contact
+### Contact
 1.	Location
 2.	Contact Information
 3.	Customer Service
