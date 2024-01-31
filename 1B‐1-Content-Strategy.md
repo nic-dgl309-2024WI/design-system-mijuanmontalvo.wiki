@@ -19,18 +19,18 @@
 * Description: Karla is a person who likes home gardening, she dedicates about 8 hours a week to gardening.
 
 ### Daniel
-• Male gender
-• Age: 35 years
-• Occupation: professional gardener
-• Location: Comox
-• Description: Daniel is a person who does landscaping for homes and businesses throughout the Comox Valley and seeks landscaping solutions.
+* Male gender
+* Age: 35 years
+* Occupation: professional gardener
+* Location: Comox
+* Description: Daniel is a person who does landscaping for homes and businesses throughout the Comox Valley and seeks landscaping solutions.
 
 ### Richard
-• Male gender
-• Age: 52 years
-• Occupation: interior decorator
-• Location: Cambel River
-• Description: Richard's work is focused on decorating apartments and offices, his decorations include natural parts such as plants, so he needs a variety of plants for the different tastes of his clients
+* Male gender
+* Age: 52 years
+* Occupation: interior decorator
+* Location: Cambel River
+* Description: Richard's work is focused on decorating apartments and offices, his decorations include natural parts such as plants, so he needs a variety of plants for the different tastes of his clients
 
 ***
 ## Need statements
@@ -56,12 +56,12 @@ Universal content
 ### 1. Header Content:
 •	Logo
 •	Menu
-o	Home
-o	About Us
-o	Products
-o	Services
-o	Community
-o	Contact
+> Home
+> About Us
+> Products
+> Services
+> Community
+> Contact
 ### 2. Footer Content:
 •	Explore
 o	Home
