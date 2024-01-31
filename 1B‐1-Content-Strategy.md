@@ -55,8 +55,7 @@
 Universal content
 ### 1. Header Content:
 * Logo
-* Menu
-> Home
+* Menu > Home
 > About Us
 > Products
 > Services
