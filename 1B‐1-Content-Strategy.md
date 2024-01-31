@@ -91,7 +91,6 @@ o	Contact
 1.	Location
 2.	Contact Information
 3.	Customer Service
-4.	Contact Info
 5.	FAQ
 6.	Customer Feedback
 
