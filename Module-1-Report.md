@@ -12,5 +12,5 @@ _Information (link) repeated in the header and footer_
 _Universal content is only listed once, not on every page._
 _All pages are not represented. Includes sub-pages._
 ## Revisions
-
+_The sections of the strategic content and sitemap project have been reviewed, therefore it is considered that the observations mentioned in the previous item are correct, currently, the CTAs of the Content Strategy are generic and are not creative, the information on the homepage is too general and there are no detailed links to go to other pages of the website, there is repeated information (links) in both the header and the footer. The sitemap does not include all possible sub-pages and the sitemap may not be very clear for other users._
 ## Reflection
