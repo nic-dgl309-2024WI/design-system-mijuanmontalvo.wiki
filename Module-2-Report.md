@@ -34,3 +34,14 @@ _In the color screen, the names of the classes that contain the colors were incl
 _A new font selection was made, “Nunito” was selected as the primary font and “Open Sans” as the secondary font. I consider that the “Nunito” font is more informal and for this type of website it will work very well. Well, especially in the titles, on the other hand the “Open Sans” font will be used in the general texts. The name of the class that contains each typeface (size, letter spacing, weight) was included in the font screen. Furthermore, it was reduced to only two types of typography._
 
 _Finally, a debug was carried out on the code and several variables that were not necessary were eliminated, in addition to renaming several classes on the page “color” and “typography” to be more consistent with the BEM methodology._
+
+## Reflection
+_I learned to structure several pages with the same menu-top and a menu-side, I have learned to make color combinations verifying a good contrast with the help of web pages that measure the ratio between two colors, I also learned to look for some color options that align with the client's theme, I learned to verify the small differences between two types of letters, the importance of applying the size, weight, and spacing of letters, to give greater importance to a desired text._
+
+_Regarding module 2, I consider that I should have chosen the colors and typography better, and I should also have organized my time better for the execution of all the items of the project._
+
+_Regarding the preparation of the project, I consider that when a person works on a project, planning is very important since projects involve many parts such as, for example, the choice of colors and typography, the review and selection of content, general structure of the site. web, the client's vision of colors and typography, etc. is also very important._
+
+_Regarding the instructions of this module, at times I have felt lost so I request that the instructions be a little more detailed. I am a little frustrated because sometimes I feel a little lost and I would like to perform better in my tasks._
+
+_I am still a little confused regarding the use of the BEM methodology, I am not clear about how an element that is part of a block should be named, and that this block is part of another block, that is, it is also an element._
