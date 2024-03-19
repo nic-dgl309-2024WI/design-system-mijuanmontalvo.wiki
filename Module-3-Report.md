@@ -14,7 +14,7 @@ _Presentation_
 
 ## Feedback
 
-_About Me does not have two columns for lists. _
+_About Me does not have two columns for lists._
 
 _Colours - you seem to only have background colours. There are no classes for text colours._
 
@@ -24,6 +24,6 @@ _Pages have different container widths. _
 
 _Spacing page does not meet requirements. Extremely long paragraph columns._
 
-_Container page does not meet requirements. _
+_Container page does not meet requirements._
 
 _Classes that should be in styles.css are in design-system.css. Missing namespaces. BEM is incorrect._
