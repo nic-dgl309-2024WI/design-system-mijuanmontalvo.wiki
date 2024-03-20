@@ -30,10 +30,6 @@ _Classes that should be in styles.css are in design-system.css. Missing namespac
 
 ## Revisions
 
-_On the spacing page I have created the class names for margin and padding, the classes have BEM and namespaces_
-
-## Reflection
-
 _For the "About me" page I have used classes to create two columns (flex and columns)._
 
 _I have added the name of the text classes (primary) for the color page._
@@ -45,3 +41,6 @@ _On the spacing page I have created the class names for marmig and padding, the 
 _On the containers page I have created the class names for Flex and Grid, the classes have namespaces, and a graphical representation of the width classes was also created. There is a new rendering for the containers page._
 
 _I have moved several classes from the design-system.css file to the style.css file_
+
+## Reflection
+
