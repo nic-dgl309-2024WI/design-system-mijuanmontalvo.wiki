@@ -36,11 +36,14 @@ _I have added the name of the text classes (primary) for the color page._
 
 _I have included a div in each with a width class of 75% so that all pages have the same size_
 
-_On the spacing page I have created the class names for marmig and padding, the classes have BEM and namespaces. There is a new representation for the spacing page._
+_On the spacing page I have created the class names for marmig and padding, the classes have namespaces. There is a new representation for the spacing page._
 
-_On the containers page I have created the class names for Flex and Grid, the classes have namespaces, and a graphical representation of the width classes was also created. There is a new rendering for the containers page._
+_On the containers page I have created the class names for Flex and Grid, the classes have namespaces. A graphical representation of the width classes was also created. There is a new representation for the containers page._
 
 _I have moved several classes from the design-system.css file to the style.css file_
 
 ## Reflection
 
+_I learned how to create classes for some elements related to spacing and containers. I consider that my organization of classes has not been good and I have not applied BEM well. I consider that it would be a good help for me if before performing a task a prototype of the expected result is shown. I really liked reviewing the container sizes on different types of screens._
+
+_Everything we are reviewing in this matter is new to me and sometimes I feel lost, however I understand that this is part of the learning._
