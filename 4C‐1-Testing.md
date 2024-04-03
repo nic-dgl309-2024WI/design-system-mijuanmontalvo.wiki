@@ -13,3 +13,22 @@ I have carried out the following tests:
 * Brand consistency: The page has consistent colors and fonts throughout the page, I performed mobility tests and I consider that the page works as planned.
 
 ## HTML and CSS code validation
+
+** HTML
+
+Below is the validation screen print of the index.html file, the validation shows that there is an error with the buttons, however I consider that it is an error that does not affect the operation of the website.
+
+![image](https://github.com/nic-dgl309-2024WI/design-system-mijuanmontalvo/assets/122574675/21faffaa-6484-4138-9629-c25c85db24eb)
+
+** CSS
+
+Below is the validation screen print of the styles.css file, the validation shows that there is an error related to the direction none property, to solve that error that property was eliminated since it was not doing any function.
+
+![image](https://github.com/nic-dgl309-2024WI/design-system-mijuanmontalvo/assets/122574675/41266b67-00c5-4372-b4b6-6544369d5b7d)
+
+By deleting that property, no error is shown in the validation:
+
+![image](https://github.com/nic-dgl309-2024WI/design-system-mijuanmontalvo/assets/122574675/8603cd8c-9093-4703-b020-0a5afed313a9)
+
+
+
