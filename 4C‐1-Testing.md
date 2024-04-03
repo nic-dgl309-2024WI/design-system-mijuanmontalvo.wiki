@@ -30,5 +30,17 @@ By deleting that property, no error is shown in the validation:
 
 ![image](https://github.com/nic-dgl309-2024WI/design-system-mijuanmontalvo/assets/122574675/8603cd8c-9093-4703-b020-0a5afed313a9)
 
+## Performance testing 
+
+The following performance tests were carried out:
+
+![image](https://github.com/nic-dgl309-2024WI/design-system-mijuanmontalvo/assets/122574675/ad8c3f5c-102c-4857-8339-162c790a52eb)
+
+![image](https://github.com/nic-dgl309-2024WI/design-system-mijuanmontalvo/assets/122574675/41b1c803-ba4a-4f9b-b7ee-813e52f2b114)
+
+![image](https://github.com/nic-dgl309-2024WI/design-system-mijuanmontalvo/assets/122574675/def36411-279f-4ad7-b8ad-d2e38fa22c28)
+
+There are some recommendations to improve performance, however due to time issues it was not possible for me to improve performance.
+
 
 
