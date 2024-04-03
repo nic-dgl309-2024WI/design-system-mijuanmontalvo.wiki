@@ -11,3 +11,5 @@ I have carried out the following tests:
 * Content: I reviewed the content of the page, most of the content is from the original design and another part was placed by me, the content complies with the tests.
 
 * Brand consistency: The page has consistent colors and fonts throughout the page, I performed mobility tests and I consider that the page works as planned.
+
+## HTML and CSS code validation
