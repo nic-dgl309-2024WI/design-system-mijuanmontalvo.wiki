@@ -42,5 +42,9 @@ The following performance tests were carried out:
 
 There are some recommendations to improve performance, however due to time issues it was not possible for me to improve performance.
 
+## Accessibility testing 
 
+When doing accessibility testing, the following errors and messages were found:
+
+![image](https://github.com/nic-dgl309-2024WI/design-system-mijuanmontalvo/assets/122574675/d51a37b3-b939-4a2f-b574-3d0746038c77)
 
