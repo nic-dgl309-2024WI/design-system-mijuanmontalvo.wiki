@@ -38,29 +38,24 @@ Testing activities were carried out on the Outback Nursery home page, the testin
 
 ## Feedback
 
-During the presentation, the following feedback was issued:
+During the presentation, the following feedback was issued (instructor):
 
-Git 
+**Git:** Some very large commits - use smaller, task-based commits. Messages are formatted correctly.
 
-Some very large commits - use smaller, task-based commits 
-Messages are formatted correctly
-Code
+**Code:** Missing namespacing.BEM not used consistently or correctly. I recommend that you do a thorough refactoring of your code to demonstrate that you understand namespacing and BEM
 
-Missing namespacing 
-BEM not used consistently or correctly 
-I recommend that you do a thorough refactoring of your code to demonstrate that you understand namespacing and BEM
-Interface
+**Interface:** Fix vertical spacing of text on hero section. Change hero CTA to go to products, not about us. Update default colours on links. Make headings consistent in style. Remove home link from navbar. Fix accessibility on CTAs. Make order of sections match navbar order. Create a consistent container width for sections. Make social icons larger. Design system - add left padding to navigation. Create consistent container widths on all pages. Fix wide columns. Add mobile for design system.
 
-Fix vertical spacing of text on hero section 
-Change hero CTA to go to products, not about us 
-Update default colours on links 
-Make headings consistent in style 
-Remove home link from navbar 
-Fix accessibility on CTAs 
-Make order of sections match navbar order 
-Create a consistent container width for sections 
-Make social icons larger 
-Design system - add left padding to navigation 
-Create consistent container widths on all pages 
-Fix wide columns 
-Add mobile for design system
+In addition, here other feedback of classmates:
+
+* Remove the link for the home page.
+* Responsive Design System.
+* Center the images.
+* Spacing should be more consistent.
+* Improve carousel text color.
+* The use of the accordion is good.
+* The images are good.
+* Improve navbar padding.
+
+
+
