@@ -2,15 +2,15 @@
 
 ## Tasks
 
-__Outback Nursery set up:
+_Outback Nursery set up:_
 
 Create and organize files for the Outback Nursery redesign
 
-__Outback Nursery code:
+_Outback Nursery code:
 
 Coding outback nursery home page to match your revised wireframes.
 
-__Design System:
+_Design System:
 
 For each page of the sidebar, a structure was added that includes a definition and examples, the pages created were:
 
@@ -27,4 +27,4 @@ For each page of the sidebar, a structure was added that includes a definition a
 * Accordion
 * Lists
 
-__Testing
+_Testing
