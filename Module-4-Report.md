@@ -57,5 +57,12 @@ In addition, here other feedback of classmates:
 * The images are good.
 * Improve navbar padding.
 
+## Revisions
+
+
+## Reflection
+
+
+## Bonus Revisions
 
 
