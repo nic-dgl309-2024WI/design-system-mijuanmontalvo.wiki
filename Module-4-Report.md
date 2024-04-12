@@ -35,3 +35,32 @@ Testing activities were carried out on the Outback Nursery home page, the testin
 * HTML and CSS code validation
 * Performance testing
 * Accessibility testing
+
+## Feedback
+
+During the presentation, the following feedback was issued:
+
+Git 
+
+Some very large commits - use smaller, task-based commits 
+Messages are formatted correctly
+Code
+
+Missing namespacing 
+BEM not used consistently or correctly 
+I recommend that you do a thorough refactoring of your code to demonstrate that you understand namespacing and BEM
+Interface
+
+Fix vertical spacing of text on hero section 
+Change hero CTA to go to products, not about us 
+Update default colours on links 
+Make headings consistent in style 
+Remove home link from navbar 
+Fix accessibility on CTAs 
+Make order of sections match navbar order 
+Create a consistent container width for sections 
+Make social icons larger 
+Design system - add left padding to navigation 
+Create consistent container widths on all pages 
+Fix wide columns 
+Add mobile for design system
