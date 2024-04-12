@@ -28,3 +28,10 @@ For each page of the sidebar, a structure was added that includes a definition a
 * Lists
 
 _Testing_
+
+Testing activities were carried out on the Outback Nursery home page, the testing included:
+
+* Quality Assurance Testing
+* HTML and CSS code validation
+* Performance testing
+* Accessibility testing
