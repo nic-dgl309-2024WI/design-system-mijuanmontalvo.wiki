@@ -1,1 +1,1 @@
-(View Wireframes)[https://github.com/nic-dgl309-2024WI/design-system-mijuanmontalvo/blob/main/Wireframes/Wireframes-Juan.pdf]
+[View Wireframes](https://github.com/nic-dgl309-2024WI/design-system-mijuanmontalvo/blob/main/Wireframes/Wireframes-Juan.pdf)
