@@ -6,11 +6,11 @@ _Outback Nursery set up:_
 
 Create and organize files for the Outback Nursery redesign
 
-_Outback Nursery code:
+_Outback Nursery code:_
 
 Coding outback nursery home page to match your revised wireframes.
 
-_Design System:
+_Design System:_
 
 For each page of the sidebar, a structure was added that includes a definition and examples, the pages created were:
 
@@ -27,4 +27,4 @@ For each page of the sidebar, a structure was added that includes a definition a
 * Accordion
 * Lists
 
-_Testing
+_Testing_
