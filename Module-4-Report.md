@@ -59,10 +59,46 @@ In addition, here other feedback of classmates:
 
 ## Revisions
 
+Based on the feedback received, the following was done:
+
+* Vertical space was added to the hero paragraph, for which some classes were also added to the CSS file to increase the vertical space between lines of an element.
+
+* The text of the hero's invoice was updated, now its text is “Check Our Products”
+
+* The estyle.css file was updated so that all <a> elements by default have a color #5564eb, this through the --clr-blue-light variable.
+
+* A consistent style was added to all homepage titles, for example now all titles are lowercase and have the same font family.
+
+* The “home” link was removed from the main menu of the website.
+
+* Accessibility was fixed in the hompege CTAs, now they all have a more attractive and not so general text, in addition, consistent styles were placed in all the CTAs.
+
+* The order of the sections was changed so that it coincides with the order of the navigation menu.
+
+* Changes were made to the width of the sections to make them more consistent.
+
+* Social media icons in the footer have been enlarged.
+
+* Added letf padding to the Design System sidebar.
+
+* All the links on the page design pages were updated so that when you click on “Desing-System” in the navigation bar it is correct.
+
+* Consistent general containers were made for all pages of the system design.
+
+* Responsive property applied throughout the design system.
+
+
 
 ## Reflection
+
+When carrying out this project, at times I felt very confused since it is the first time that I have carried out a web project that involves many parts and many topics, however I consider that I learned a lot about how to plan the code of a project. It is very important from the beginning to have a good planning of the structure of the code, of the names of the classes, names of variables and in general it is important to have a good planning from the beginning since later it is more difficult to organize and go back.
+
+In general I am happy with the project and I would have liked to have been clearer about the BEM methodology.
 
 
 ## Bonus Revisions
 
+As additional work, I carried out a general review of the entire project, tried to find design problems and corrected them to try to have the best possible final product.
+
+Review all screens in the project and try to make the entire project responsive.
 
